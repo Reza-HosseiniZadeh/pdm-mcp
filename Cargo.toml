@@ -1,0 +1,47 @@
+[package]
+name = "pdm-mcp"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.96"
+description = "MCP server that lets AI agents drive Persian Download Manager on Windows"
+license = "Apache-2.0"
+publish = false
+
+[lib]
+name = "pdm_mcp"
+path = "src/lib.rs"
+
+[[bin]]
+name = "pdm-mcp"
+path = "src/main.rs"
+
+[features]
+# Lets links to this computer's loopback address through, so the program can be
+# tested against a server on the same machine. Debug builds only.
+local-test-hosts = []
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Com",
+    "Win32_System_IO",
+    "Win32_System_Pipes",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+] }
+
+[target.'cfg(windows)'.build-dependencies]
+# Compiles the Windows version resource (file properties) with rc.exe.
+winresource = "0.1"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
