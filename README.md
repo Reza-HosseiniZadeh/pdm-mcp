@@ -1,5 +1,7 @@
 # pdm-mcp
 
+[راهنمای فارسی](README.fa.md)
+
 An [MCP](https://modelcontextprotocol.io) server that lets an AI agent drive
 [Persian Download Manager](https://persiandownloadmanager.com) (PDM) on Windows.
 It speaks MCP over stdio and talks to the local PDM service through PDM's own
@@ -228,5 +230,16 @@ rotated at 1 MiB and one old file is kept.
 - [PROTOCOL.md](PROTOCOL.md): the MCP methods and the PDM pipe messages used.
 - [SECURITY.md](SECURITY.md): the threat model and how to report a problem.
 
-Licensed under the Apache License 2.0. See [LICENSE](LICENSE) and
-[NOTICE](NOTICE).
+## License and credit
+
+Copyright 2026 Reza HosseiniZadeh. Licensed under the
+[Apache License 2.0](LICENSE).
+
+You may use, change and redistribute this code, also in commercial products.
+If you distribute it or something built from it, the license requires you to:
+
+- include a copy of the license;
+- keep the copyright notices in the source;
+- pass on the credit in [NOTICE](NOTICE), in a NOTICE file, in the
+  documentation or where your program shows such notices;
+- say which files you changed.
