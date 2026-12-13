@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/banner-dark.svg">
-  <img src="docs/img/banner-light.svg" alt="pdm-mcp" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/banner-fa-dark.svg">
+  <img src="docs/img/banner-fa-light.svg" alt="pdm-mcp" width="100%">
 </picture>
 
 <p align="center">
