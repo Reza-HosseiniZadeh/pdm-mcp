@@ -42,13 +42,17 @@ Adding a playlist works only when downloads may start without asking.
 
 In PDM, go to "Settings → MCP / AI assistants" and turn on "Let AI assistants add downloads (MCP)".
 
+<p align="center"><img src="docs/img/mcp-on-en.png" alt="Turn on MCP" width="680"></p>
+
 ### 2. Connect your app
 
-Click "Connect" once next to the app's name. PDM writes the settings itself, so there is nothing to copy.
+Pick the app in the list and turn on the switch next to "PDM + app name". PDM writes the settings itself, so there is nothing to copy. In the classic look, click "Connect" instead.
 
-If PDM says the app is open, quit it completely and click "Connect" again.
+If PDM says the app is open, quit it completely and try again.
 
-If there is no "Connect" button, PDM did not find the app on this computer. Click "Copy setup" and paste it into that app's MCP settings.
+If it says "Not found on this computer", click "Copy setup" and paste it into that app's MCP settings.
+
+<p align="center"><img src="docs/img/mcp-connect-en.png" alt="Connect your app" width="680"></p>
 
 ### 3. Close the app and open it again
 
@@ -70,13 +74,15 @@ If the app does not use PDM, name it: "Download this with PDM".
 
 PDM shows the file name, the size and the folder. If they are right, click "Start Download". Nothing is downloaded until you confirm it.
 
+<p align="center"><img src="docs/img/mcp-confirm-en.png" alt="Confirm the download" width="520"></p>
+
 ### Don't want to be asked every time?
 
 Turn on "Start downloads without asking me". Links that end in a program file are still shown to you first.
 
 ### Disconnecting
 
-Click "Disconnect" on the same page, or turn off the first option so that no assistant can use PDM.
+Turn off the same switch ("Disconnect" in the classic look), or turn off the first option so that no assistant can use PDM.
 
 ## You stay in control
 

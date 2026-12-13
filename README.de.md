@@ -42,13 +42,17 @@ Playlists lassen sich nur hinzufügen, wenn Downloads ohne Nachfrage starten dü
 
 Öffnen Sie in PDM „Einstellungen → MCP / KI-Assistenten“ und schalten Sie „KI-Assistenten dürfen Downloads hinzufügen (MCP)“ ein.
 
+<p align="center"><img src="docs/img/mcp-on-de.png" alt="MCP einschalten" width="680"></p>
+
 ### 2. Ihre App verbinden
 
-Klicken Sie neben dem Namen der App einmal auf „Verbinden“. PDM trägt die Einstellungen selbst ein, Sie müssen nichts kopieren.
+Wählen Sie die App in der Liste und schalten Sie den Schalter neben „PDM + Name der App“ ein. PDM trägt die Einstellungen selbst ein, Sie müssen nichts kopieren. In der klassischen Ansicht klicken Sie stattdessen auf „Verbinden“.
 
-Meldet PDM, dass die App geöffnet ist, beenden Sie sie vollständig und klicken Sie erneut auf „Verbinden“.
+Meldet PDM, dass die App geöffnet ist, beenden Sie sie vollständig und versuchen Sie es noch einmal.
 
-Fehlt die Schaltfläche „Verbinden“, hat PDM die App auf diesem Computer nicht gefunden. Klicken Sie dann auf „Einrichtung kopieren“ und fügen Sie den Text in die MCP-Einstellungen der App ein.
+Steht dort „Auf diesem Computer nicht gefunden“, klicken Sie auf „Einrichtung kopieren“ und fügen Sie den Text in die MCP-Einstellungen der App ein.
+
+<p align="center"><img src="docs/img/mcp-connect-de.png" alt="Ihre App verbinden" width="680"></p>
 
 ### 3. App schließen und neu öffnen
 
@@ -70,13 +74,15 @@ Verwendet die App PDM nicht, nennen Sie den Namen: „Lade das mit PDM herunter�
 
 PDM zeigt Dateiname, Größe und Speicherort. Stimmt alles, klicken Sie auf „Download starten“. Ohne Ihre Bestätigung wird nichts heruntergeladen.
 
+<p align="center"><img src="docs/img/mcp-confirm-de.png" alt="Den Download bestätigen" width="520"></p>
+
 ### Sie möchten nicht jedes Mal gefragt werden?
 
 Schalten Sie „Downloads starten, ohne mich zu fragen“ ein. Links, die auf eine Programmdatei enden, werden Ihnen weiterhin zuerst angezeigt.
 
 ### Verbindung trennen
 
-Klicken Sie auf derselben Seite auf „Trennen“ oder schalten Sie die erste Option aus. Dann kann kein Assistent PDM verwenden.
+Schalten Sie denselben Schalter aus (klassische Ansicht: „Trennen“) oder schalten Sie die erste Option aus. Dann kann kein Assistent PDM verwenden.
 
 ## Sie behalten die Kontrolle
 

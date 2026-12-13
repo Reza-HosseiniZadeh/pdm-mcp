@@ -42,13 +42,17 @@ Oynatma listesi ekleme yalnızca indirmelerin sormadan başlamasına izin verdi�
 
 PDM'de “Ayarlar → MCP / yapay zekâ” sayfasına gidin ve “Yapay zekâ asistanları indirme ekleyebilsin (MCP)” seçeneğini açın.
 
+<p align="center"><img src="docs/img/mcp-on-tr.png" alt="MCP'yi açın" width="680"></p>
+
 ### 2. Uygulamanızı bağlayın
 
-Uygulamanın adının yanındaki “Bağlan” düğmesine bir kez tıklayın. Ayarları PDM kendisi yazar; hiçbir şey kopyalamanız gerekmez.
+Listeden uygulamayı seçin ve “PDM + uygulama adı”nın yanındaki anahtarı açın. Ayarları PDM kendisi yazar; hiçbir şey kopyalamanız gerekmez. Klasik görünümde bunun yerine “Bağlan” düğmesine tıklayın.
 
-PDM uygulamanın açık olduğunu söylerse uygulamayı tamamen kapatın ve yeniden “Bağlan”a tıklayın.
+PDM uygulamanın açık olduğunu söylerse uygulamayı tamamen kapatın ve yeniden deneyin.
 
-“Bağlan” düğmesi yoksa PDM uygulamayı bu bilgisayarda bulamamıştır. “Kurulumu kopyala”ya tıklayın ve metni o uygulamanın MCP ayarlarına yapıştırın.
+“Bu bilgisayarda bulunamadı” yazıyorsa “Kurulumu kopyala”ya tıklayın ve metni o uygulamanın MCP ayarlarına yapıştırın.
+
+<p align="center"><img src="docs/img/mcp-connect-tr.png" alt="Uygulamanızı bağlayın" width="680"></p>
 
 ### 3. Uygulamayı kapatıp yeniden açın
 
@@ -70,13 +74,15 @@ Uygulama PDM'yi kullanmazsa adını da yazın: “Bunu PDM ile indir”.
 
 PDM dosya adını, boyutunu ve kaydedileceği yeri gösterir. Doğruysa “İndirmeyi başlat”a tıklayın. Siz onaylamadan hiçbir şey indirilmez.
 
+<p align="center"><img src="docs/img/mcp-confirm-tr.png" alt="İndirmeyi onaylayın" width="520"></p>
+
 ### Her seferinde sorulmasın mı istiyorsunuz?
 
 “İndirmeleri bana sormadan başlat” seçeneğini açın. Bir program dosyasıyla biten bağlantılar yine de önce size gösterilir.
 
 ### Bağlantıyı kesme
 
-Aynı sayfada “Bağlantıyı kes”e tıklayın ya da ilk seçeneği kapatın; böylece hiçbir asistan PDM'yi kullanamaz.
+Aynı anahtarı kapatın (klasik görünümde “Bağlantıyı kes”) ya da ilk seçeneği kapatın; böylece hiçbir asistan PDM'yi kullanamaz.
 
 ## Kontrol sizde
 
